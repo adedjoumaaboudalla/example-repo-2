@@ -1,2 +1,2 @@
-# example-repo-2
-Example repository 2
+# Repository 2
+This is an example repository created with Terraform count.
